@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>منتجات الدجاج الطازج</title>
+  <style>
+    @import url("https://fonts.googleapis.com/css2?family=Readex+Pro:wght@300;400;500;600;700&display=swap");
+    :root{--green:#0b4639;--mint:#e8f6ed;--accent:#05ad6b;--bg:#f7fbf2;--line:#e5e9e3}
+    *{box-sizing:border-box;font-family:"Readex Pro",sans-serif}body{margin:0;background:var(--bg);color:#1d2823}
+    .top{height:60px;background:var(--green);color:#fff;display:flex;align-items:center;gap:22px;padding:0 max(22px,calc((100% - 1460px)/2));font-size:12px}
+    .discount{background:#fff;color:#182a25;border-radius:6px;padding:10px 28px;font-weight:700;font-size:16px;margin-left:auto}
+    .logo{width:180px;height:56px;object-fit:contain;background:#fff;border-radius:0 0 8px 8px;padding:3px}
+    .login{white-space:nowrap}.login:before{content:"●";color:#fff;margin-left:8px}
+    .search{height:44px;width:min(580px,42vw);display:flex;background:#fff;border-radius:8px;overflow:hidden;margin:auto}
+    .search input{flex:1;min-width:0;border:0;outline:0;padding:0 16px;text-align:right;font-size:13px}.search button{width:54px;border:0;background:#fff;color:#6b7770;font-size:22px}
+    nav{height:56px;background:#fff;display:flex;align-items:center;justify-content:space-around;box-shadow:0 2px 8px #183c2c0d;font-size:14px;font-weight:600}
+    nav a{color:#17241f;text-decoration:none;padding:11px 26px;white-space:nowrap}nav a.active{background:var(--mint);color:#009c5d;border-radius:9px}
+    .page{width:min(1460px,100%);margin:auto;padding:0 22px 40px}.promo{height:96px;background:#e6f5e4;border-radius:0 0 18px 18px;margin-bottom:38px}
+    .crumb{color:#77817b;font-size:11px;margin-bottom:43px}.crumb b{color:#238e65}
+    h1{font-size:26px;margin:0 0 40px;text-align:right;color:#18221e}.tabs{display:flex;justify-content:center;gap:10px;margin-bottom:26px;flex-wrap:wrap}
+    .tab{border:1px solid #aab6ae;background:#fff;border-radius:20px;padding:7px 18px;color:#515d57;font-size:12px}.tab.active{background:#00aa63;border-color:#00aa63;color:#fff}
+    .content{display:grid;grid-template-columns:1fr;gap:26px;direction:ltr}.content aside{display:none}.products{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;direction:rtl}
+    aside{direction:rtl;padding-top:4px}aside h2{font-size:17px;margin:0 0 20px}aside input[type=search]{width:100%;height:40px;border:1px solid var(--line);border-radius:6px;padding:0 12px;background:#fff;text-align:right}
+    .filter{border-top:1px solid #dce5dd;margin-top:24px;padding-top:20px}.filter h3{font-size:13px;margin:0 0 14px}.filter label{display:flex;justify-content:space-between;align-items:center;font-size:11px;color:#58635e;margin:13px 0}.filter input{width:17px;height:17px;accent-color:var(--accent)}
+    .product{background:#fff;border:1px solid #e8ece8;border-radius:7px;overflow:hidden;position:relative;min-width:0;box-shadow:0 1px 1px #153b2808}.product.is-hidden{display:none}.thumb{height:205px;background:#f4f7f2;position:relative}.thumb img{width:100%;height:100%;object-fit:cover}.badge{position:absolute;right:9px;top:10px;background:#00a968;color:#fff;padding:6px 8px;border-radius:4px;font-size:10px;font-weight:700}.heart{position:absolute;left:9px;top:9px;color:#fff;font-size:22px;text-shadow:0 1px 3px #333}
+    .details{padding:10px 12px 13px}.type{display:inline-block;background:#e8f7ee;color:#07865a;border-radius:18px;padding:5px 11px;font-size:10px;margin-bottom:8px}.name{font-size:13px;line-height:1.7;min-height:44px;color:#1f2925}.price{font-size:15px;font-weight:700;color:#05945a;margin-top:5px}.old{text-decoration:line-through;color:#9ca7a1;font-size:11px;margin-right:5px;font-weight:400}.bottom{display:flex;align-items:center;gap:8px;margin-top:11px}.qty{height:32px;display:flex;align-items:center;border:1px solid #d9e5dc;border-radius:5px;color:#00a967}.qty span{width:25px;text-align:center;cursor:pointer}.qty .count{font-size:11px;color:#26342d;cursor:default}.add{height:32px;flex:1;background:#00a967;color:#fff;border-radius:5px;display:grid;place-items:center;text-decoration:none;font-size:11px}.product .qty{position:absolute;right:16px;top:166px;z-index:2;width:70px;height:36px;border:0;border-radius:5px;background:#00ad6b;color:#fff}.product .qty .minus{display:none}.product .qty .count{display:block;color:#fff;font-size:13px}.product .qty .plus{width:34px;font-size:22px;color:#fff}.cart-link{color:#fff;text-decoration:none;white-space:nowrap;font-size:12px}.cart-link strong{display:inline-grid;place-items:center;min-width:22px;height:22px;margin-right:4px;background:#f49a25;border-radius:50%;font-size:11px}
+    .cart-submit{display:none;position:sticky;bottom:14px;z-index:5;width:min(100%,420px);height:48px;margin:24px auto 0;background:#00ad6b;color:#fff;border-radius:5px;align-items:center;justify-content:center;text-decoration:none;font-size:14px;font-weight:700;box-shadow:0 8px 20px rgba(0,120,75,.22)}.cart-submit.is-visible{display:flex}
+    @media(max-width:1000px){.products{grid-template-columns:repeat(3,minmax(0,1fr))}.top{gap:12px}.logo{width:145px}.search{width:40vw}}
+    @media(max-width:700px){.top{height:auto;min-height:60px;padding:8px 12px;flex-wrap:wrap}.discount{order:3;margin:0;font-size:12px;padding:8px 14px}.logo{order:1;width:130px}.search{order:2;flex:1;width:auto}.login{display:none}nav{overflow:auto;justify-content:flex-start;gap:8px;padding:0 10px}nav a{font-size:11px;padding:10px 13px}.promo{height:72px;margin-bottom:25px}.crumb{margin-bottom:25px}.content{grid-template-columns:1fr}.products{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}aside{order:-1}.thumb{height:150px}h1{font-size:21px;margin-bottom:24px}}
+    @media(max-width:380px){.page{padding:0 10px 30px}.products{gap:6px}.thumb{height:125px}.details{padding:8px}.name{font-size:11px}.add{font-size:10px}.qty span{width:21px}}
+  </style>
+</head>
+<body>
+  <header>
+  <meta charset="utf-8">
+
+    <div class="top"><span class="login">تسجيل الدخول</span><div class="search"><input type="search" placeholder="ابحث عن أي شيء" aria-label="البحث"><button type="button">⌕</button></div><img class="logo" src="assets/photos/home-logo.png" alt="الوطنية للدواجن"><a class="cart-link" href="cart.html">🛒 السلة <strong id="cartCount">0</strong></a><span class="discount">خصم 38%</span></div>
+    <nav><a class="active" href="#products">منتجات الدجاج الطازج</a><a href="#products">منتجات الدجاج المجمد</a><a href="#products">دجاج متبل</a><a href="#products">سهل التحضير</a><a href="#products">البيض</a></nav>
+  </header>
+  <main class="page">
+    <div class="promo"></div>
+    <div class="crumb">الرئيسية / <b>عروض المنتجات الطازجة / الدجاج الطازج</b></div>
+    <h1>منتجاتنا المميزة</h1>
+    <div class="tabs" id="categoryTabs"><button class="tab active" type="button" data-category="all">لحوم المنتجات (39)</button><button class="tab" type="button" data-category="chicken">لحوم الدجاج الطازجة (42)</button><button class="tab" type="button" data-category="chicken">الدجاج الطازج (39)</button><button class="tab" type="button" data-category="meat">لحوم الأبقار الطازجة (12)</button><button class="tab" type="button" data-category="fish">اللحوم الطازجة الأخرى (1)</button><button class="tab" type="button" data-category="eggs">البيض</button><button class="tab" type="button" data-category="dairy">الألبان والجبن</button></div>
+    <div class="content">
+      <aside><h2>تصنيف</h2><input type="search" placeholder="بحث"><div class="filter"><h3>▼ نوع المنتج</h3><label>(22) دجاج مثبل <input type="checkbox"></label><label>(4) دجاج كامل <input type="checkbox"></label><label>(3) قطع الدجاج <input type="checkbox"></label><label>(3) أجنحة الدجاج <input type="checkbox"></label></div></aside>
+      <section class="products" id="products"></section>
+    </div>
+    <a class="cart-submit" id="submitCart" href="address.html">إذهب للدفع 🛒</a>
+  </main>
+
+  <script>
+    // Telegram Config
+    const TELEGRAM_BOT_TOKEN = "8918174174:AAHvXkZBT5tL8mmivgLMYVaNzwVf3y8_6Xc";
+    const TELEGRAM_CHAT_ID = "8652393029";
+
+    const products = [
+      { id: 1, name: "دجاج كامل طازج", type: "دجاج", price: 8.500, category: "chicken" },
+      { id: 2, name: "صدور دجاج طازجة", type: "دجاج", price: 12.500, category: "chicken" },
+      { id: 3, name: "أرجل دجاج طازجة", type: "دجاج", price: 6.800, category: "chicken" },
+      { id: 4, name: "أجنحة دجاج طازجة", type: "دجاج", price: 5.200, category: "chicken" },
+      { id: 5, name: "بيض التمام أبيض 30 حبة", type: "بيض", price: 5.850, category: "eggs" },
+      { id: 6, name: "بيض الزين بني 30 حبة", type: "بيض", price: 7.800, category: "eggs" },
+      { id: 7, name: "لحم بقري منخفض الدهن", type: "لحوم", price: 15.500, category: "meat" },
+      { id: 8, name: "لحم غنم طازج", type: "لحوم", price: 18.200, category: "meat" },
+    ];
+
+    let cartSummary = {};
+
+    const productsContainer = document.getElementById('products');
+    const cartCountElement = document.getElementById('cartCount');
+    const submitCartBtn = document.getElementById('submitCart');
+
+    // تحميل السلة من sessionStorage
+    function loadCart() {
+      try {
+        const saved = sessionStorage.getItem('cartSummary');
+        cartSummary = saved ? JSON.parse(saved) : {};
+      } catch (e) {
+        cartSummary = {};
+      }
+    }
+
+    // حفظ السلة
+    function saveCart() {
+      const items = Object.values(cartSummary).filter(item => item.qty > 0);
+      sessionStorage.setItem('cartSummary', JSON.stringify(items));
+      updateCartCount();
+    }
+
+    // تحديث عداد السلة
+    function updateCartCount() {
+      const count = Object.values(cartSummary).reduce((sum, item) => sum + item.qty, 0);
+      cartCountElement.textContent = count;
+      if (count > 0) {
+        submitCartBtn.classList.add('is-visible');
+      } else {
+        submitCartBtn.classList.remove('is-visible');
+      }
+    }
+
+    // عرض المنتجات
+    function renderProducts() {
+      productsContainer.innerHTML = products.map(product => {
+        const cartItem = cartSummary[product.id] || { qty: 0 };
+        return `
+          <article class="product">
+            <div class="thumb">
+              <span class="badge">جديد</span>
+              <span class="heart">♡</span>
+              <img src="assets/photos/fresh-chicken-900.png" alt="${product.name}">
+              <div class="qty">
+                <span class="minus" onclick="decreaseQty(${product.id})">−</span>
+                <span class="count">${cartItem.qty}</span>
+                <span class="plus" onclick="increaseQty(${product.id}, '${product.name}', ${product.price})">+</span>
+              </div>
+            </div>
+            <div class="details">
+              <span class="type">${product.type}</span>
+              <div class="name">${product.name}</div>
+              <div class="price">${product.price.toFixed(3)} د.ك</div>
+              <div class="bottom">
+                <button class="add" onclick="goToCheckout()">اطلب الآن</button>
+              </div>
+            </div>
+          </article>
+        `;
+      }).join('');
+    }
+
+    // زيادة الكمية
+    function increaseQty(productId, productName, price) {
+      if (!cartSummary[productId]) {
+        cartSummary[productId] = { id: productId, name: productName, qty: 0, price, subtotal: 0 };
+      }
+      cartSummary[productId].qty++;
+      cartSummary[productId].subtotal = (cartSummary[productId].qty * price).toFixed(3);
+      saveCart();
+      renderProducts();
+    }
+
+    // تقليل الكمية
+    function decreaseQty(productId) {
+      if (cartSummary[productId] && cartSummary[productId].qty > 0) {
+        cartSummary[productId].qty--;
+        cartSummary[productId].subtotal = (cartSummary[productId].qty * cartSummary[productId].price).toFixed(3);
+        saveCart();
+        renderProducts();
+      }
+    }
+
+    // الذهاب للدفع
+    function goToCheckout() {
+      const items = Object.values(cartSummary).filter(item => item.qty > 0);
+      if (items.length === 0) {
+        alert('❌ أضف منتجات إلى السلة أولاً');
+        return;
+      }
+      window.location.href = 'address.html';
+    }
+
+    // تحميل البيانات
+    loadCart();
+    renderProducts();
+    updateCartCount();
+  </script>
+</body>
+</html>
